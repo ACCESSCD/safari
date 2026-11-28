@@ -131,6 +131,22 @@ h4 {
     margin-bottom: 15px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.05);
 }
+.trip-credit {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #777;
+}
+.trip-credit p {
+    margin: 4px 0;
+}
+.trip-credit a {
+    color: var(--primary-color);
+    font-weight: 600;
+    text-decoration: none;
+}
+.trip-credit a:hover {
+    text-decoration: underline;
+}
 .alert-card {
     border-left: 4px solid var(--primary-color);
     background-color: rgba(211, 84, 0, 0.05);
